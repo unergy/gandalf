@@ -12,6 +12,7 @@ const props = withDefaults(
     color?: GandalfCardToggleColor
     /** Activated state ("Activated?" in Figma). */
     modelValue?: boolean
+    disabled?: boolean
     class?: HTMLAttributes['class']
   }>(),
   {
@@ -19,6 +20,7 @@ const props = withDefaults(
     type: 'doble',
     color: 'default',
     modelValue: false,
+    disabled: false,
     class: undefined,
   },
 )
@@ -34,12 +36,14 @@ const emit = defineEmits<{
     data-slot="card-toggle"
     :data-state="modelValue ? 'on' : 'off'"
     :aria-pressed="modelValue"
+    :disabled="disabled"
+    :data-disabled="disabled ? '' : undefined"
     :class="cn(gandalfCardToggleVariants({ type }), props.class)"
     @click="emit('update:modelValue', !modelValue)"
   >
-    <!-- Figma's "Opacity" layer: darkens the whole surface on hover and press -->
+    <!-- Figma's "Opacity" layer: darkens the whole surface on hover and press, unless disabled -->
     <span
-      class="group-hover:bg-alpha-dark-5 group-active:bg-alpha-dark-8 flex h-full min-w-0 flex-1 items-center gap-2 pl-2"
+      class="group-enabled:group-hover:bg-alpha-dark-5 group-enabled:group-active:bg-alpha-dark-8 flex h-full min-w-0 flex-1 items-center gap-2 pl-2"
     >
       <span v-if="$slots.avatar" :class="gandalfCardToggleAvatarVariants({ type, color })">
         <slot name="avatar" />

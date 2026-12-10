@@ -5,7 +5,7 @@ export { default as GCardToggle } from './CardToggle.vue'
 
 // Figma: Card → Card Toggle. Property names (`type`, `report` / `doble`) follow the design.
 export const gandalfCardToggleVariants = cva(
-  'group flex w-full cursor-pointer overflow-clip rounded-xl border-[1.5px] border-transparent bg-card text-left outline-none focus-visible:ring-2 focus-visible:ring-ring data-[state=on]:border-accent-primary-foreground data-[state=on]:bg-accent-primary',
+  'group flex w-full cursor-pointer overflow-clip rounded-xl border-[1.5px] border-transparent bg-card text-left outline-none focus-visible:ring-2 focus-visible:ring-ring data-[state=on]:border-accent-primary-foreground data-[state=on]:bg-accent-primary disabled:cursor-not-allowed disabled:opacity-50',
   {
     variants: {
       type: {

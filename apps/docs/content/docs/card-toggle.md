@@ -46,6 +46,14 @@ const active = ref(false)
 />
 ```
 
+### Disabled
+
+For an option that can't be chosen right now (still loading, or not available), pass `disabled`. The card keeps its activated state but can't be toggled:
+
+```vue
+<GCardToggle title="Item 2" description="Not available" disabled />
+```
+
 ### Types
 
 | `type` | Figma | Height | Shows |
@@ -78,6 +86,10 @@ items:
     type: "boolean"
     default: "false"
     description: Activated state (v-model), "Activated?" in Figma.
+  - name: disabled
+    type: "boolean"
+    default: "false"
+    description: Not selectable. Renders a native `disabled` button with `data-disabled`, at half opacity, without hover or press, and never emits `update:modelValue`.
 ---
 ::
 

@@ -75,7 +75,8 @@ function onKeydown(event: KeyboardEvent) {
       class="bg-information-muted flex w-full flex-col overflow-clip rounded-xl px-3 py-2 text-base leading-normal whitespace-nowrap"
     >
       <span class="text-information-bold truncate font-semibold">{{ editingLabel }}</span>
-      <span class="text-base-foreground truncate">{{ editing }}</span>
+      <!-- information-muted stays light in dark mode -->
+      <span class="text-base-foreground dark:text-base-on-inverse truncate">{{ editing }}</span>
     </div>
 
     <textarea

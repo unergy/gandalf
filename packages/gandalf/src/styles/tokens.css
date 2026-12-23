@@ -30,14 +30,14 @@
   --color-muted-quiet: var(--color-slate-200);
 
   /* Figma base/base. Named base-base: a color called `base` would turn `text-base` into a color utility */
-  --color-base-base: var(--color-slate-50);
-  --color-base-loud: var(--color-slate-100);
-  --color-base-foreground: var(--color-slate-700);
-  --color-base-foreground-loud: var(--color-slate-800);
-  --color-base-foreground-quiet: var(--color-slate-600);
-  --color-base-foreground-extra-quiet: var(--color-slate-400);
-  --color-base-inverse: var(--color-slate-800);
-  --color-base-on-inverse: var(--color-white);
+  --color-base-base: var(--base-base);
+  --color-base-loud: var(--base-loud);
+  --color-base-foreground: var(--base-foreground);
+  --color-base-foreground-loud: var(--base-foreground-loud);
+  --color-base-foreground-quiet: var(--base-foreground-quiet);
+  --color-base-foreground-extra-quiet: var(--base-foreground-extra-quiet);
+  --color-base-inverse: var(--base-inverse);
+  --color-base-on-inverse: var(--base-on-inverse);
   /* Figma alpha/*: overlays for hovered and pressed surfaces (values in :root) */
   --color-alpha-dark-5: var(--alpha-dark-5);
   --color-alpha-dark-8: var(--alpha-dark-8);
@@ -51,11 +51,11 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  --color-bni-background: var(--color-white);
-  --color-bni-border-loud: var(--color-slate-300);
-  --color-bni-border-extra-loud: var(--color-slate-500);
-  --color-bni-border: var(--color-slate-200);
-  --color-bni-input: var(--color-slate-100);
+  --color-bni-background: var(--bni-background);
+  --color-bni-border-loud: var(--bni-border-loud);
+  --color-bni-border-extra-loud: var(--bni-border-extra-loud);
+  --color-bni-border: var(--bni-border);
+  --color-bni-input: var(--bni-input);
   --color-bni-ring: var(--color-purple-400);
 
   --color-chart-1: var(--chart-1);
@@ -163,6 +163,19 @@
   --background: oklch(1 0 0);
   --foreground: #314158;
   --brand: #2c2039;
+  --base-base: var(--color-slate-50);
+  --base-loud: var(--color-slate-100);
+  --base-foreground: var(--color-slate-700);
+  --base-foreground-loud: var(--color-slate-800);
+  --base-foreground-quiet: var(--color-slate-600);
+  --base-foreground-extra-quiet: var(--color-slate-400);
+  --base-inverse: var(--color-slate-800);
+  --base-on-inverse: var(--color-white);
+  --bni-background: var(--color-white);
+  --bni-border-loud: var(--color-slate-300);
+  --bni-border-extra-loud: var(--color-slate-500);
+  --bni-border: var(--color-slate-200);
+  --bni-input: var(--color-slate-100);
 }
 
 .dark {
@@ -206,6 +219,20 @@
   --font-mono:
     ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
     monospace;
+  /* Figma has no dark values for these: they follow the shadcn neutrals above. */
+  --base-base: oklch(0.205 0 0);
+  --base-loud: oklch(0.269 0 0);
+  --base-foreground: oklch(0.922 0 0);
+  --base-foreground-loud: oklch(0.985 0 0);
+  --base-foreground-quiet: oklch(0.708 0 0);
+  --base-foreground-extra-quiet: oklch(0.556 0 0);
+  --base-inverse: oklch(0.922 0 0);
+  --base-on-inverse: oklch(0.205 0 0);
+  --bni-background: oklch(0.205 0 0);
+  --bni-border-loud: oklch(1 0 0 / 20%);
+  --bni-border-extra-loud: oklch(0.556 0 0);
+  --bni-border: oklch(1 0 0 / 10%);
+  --bni-input: oklch(0.269 0 0);
   --radius: 0.5rem;
 }
 
